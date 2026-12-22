@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated data
+/data/
+/outbox/
+/checkpoints.sqlite
+*.png
+
+# Node
+web/node_modules/
+web/dist/
